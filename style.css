@@ -1,0 +1,18 @@
+body{
+    background-color: rgb(104, 80, 50);
+    text-align: center;
+    color: aliceblue;
+}
+input{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid white;
+    width: 250px;
+}
+li{
+    list-style:  none;
+    padding: 10px;
+    border: 1px solid white;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
